@@ -1,0 +1,1 @@
+-keep class com.example.ndk_pic.processing.NativeImageBridge { *; }
